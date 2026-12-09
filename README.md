@@ -25,31 +25,29 @@
 </div>
 
 <br/>
-
-☁️ A little story about me
-
-Hello, world! I'm Shraddha Gupta 🩵
-
-A curious mind, a creative thinker, and a developer who loves turning ideas into reality.
-
-I find joy in exploring the endless possibilities of technology — whether it's building full-stack applications, designing backend systems, or experimenting with the fascinating world of artificial intelligence.
-
-I believe every line of code is an opportunity to learn, create, and make something meaningful.
-
 <br/>
 
-💻 Building thoughtful full-stack applications.
-🤖 Exploring AI/ML and intelligent solutions.
-🌐 Learning backend engineering and system design.
-✨ Constantly experimenting, improving, and creating.
+**☁️ A little story about me**
+
+**Hello, world! I'm Shraddha Gupta 🩵**
+
+*A curious mind, a creative thinker and a developer who loves turning ideas into reality.*
+
+I love exploring the endless possibilities of technology and turning ideas into meaningful digital experiences.
+
+Whether it's crafting full-stack applications, designing efficient backend systems, or experimenting with the fascinating world of Artificial Intelligence, I enjoy every part of the journey.
+
+***For me, coding isn't just about writing lines of code. It's about curiosity, creativity, and bringing possibilities to life.***
 
 <br/>
 
 <div align="center">
 
-Quiet by nature, curious by design, and always building something.
+Quiet by nature, curious by design, and always building something. 🩵
 
 </div>
+
+<br/>
 
 🩵 My tech universe
 
