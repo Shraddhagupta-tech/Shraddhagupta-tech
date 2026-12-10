@@ -49,7 +49,7 @@ Quiet by nature, curious by design, and always building something. 🩵
 
 <br/>
 
-🩵 My tech universe
+<h2>🩵 My tech universe<h2/>
 
 <div align="center">
 
@@ -82,35 +82,35 @@ Quiet by nature, curious by design, and always building something. 🩵
 <img src="https://skillicons.dev/icons?i=python,sklearn" />
 
 </div>
-
-🌊 My GitHub journey
+<br/>
+<h2>🌊 My GitHub journey<h2/>
 
 <div align="center">
-
-<a href="https://github.com/shraddhagupta-tech">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shraddhagupta-tech&show_icons=true&hide_border=true&bg_color=102A43&title_color=A8E0FF&icon_color=64C7F2&text_color=E0F2FE" />
-</a>
-<a href="https://github.com/shraddhagupta-tech">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shraddhagupta-tech&layout=compact&hide_border=true&bg_color=102A43&title_color=A8E0FF&text_color=E0F2FE" />
-</a>
-
-<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=shraddhagupta-tech&hide_border=true&background=102A43&ring=64C7F2&fire=9DE0FF&currStreakLabel=A8E0FF&sideLabels=A8E0FF&dates=9CBFD5&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
+<br/>
 
+<h2>📈 Contribution Activity Graph<h2/>
+<div>
+<a href="https://github.com/shraddhagupta-tech">
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shraddhagupta-tech&bg_color=102A43&color=A8E0FF&line=64C7F2&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Graph"/>
+</a>
+<div/>
 <br/>
 
 <div align="center">
 
 ✨ A little reminder
-Dream big. Stay curious. Keep building.
 
-Thanks for visiting my little corner of GitHub! 🩵
+<p><i>Dream big. Stay curious. Keep building.</i></p>
+
+<p>Thanks for visiting my little corner of GitHub! 🩵</p>
+
+</div>
 
 <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B9E8FF,35:69C3EC,70:247BA0,100:164E70&height=140&section=footer" width="100%" />
 
-</div>
