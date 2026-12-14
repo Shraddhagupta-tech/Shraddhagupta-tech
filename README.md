@@ -8,9 +8,9 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=shraddhagupta-tech&style=for-the-badge&color=69BCE5&label=PROFILE+VISITORS" />
+<!-- <img src="https://komarev.com/ghpvc/?username=shraddhagupta-tech&style=for-the-badge&color=69BCE5&label=PROFILE+VISITORS" /> -->
 
-<br/><br/>
+<br/>
 
 <a href="https://www.linkedin.com/in/shraddha-gupta-tech/">
 <img src="https://img.shields.io/badge/LinkedIn-247BA0?style=for-the-badge&logo=linkedin&logoColor=white" />
