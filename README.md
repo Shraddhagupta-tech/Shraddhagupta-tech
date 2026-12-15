@@ -8,7 +8,8 @@
 
 <br/>
 
-<!-- <img src="https://komarev.com/ghpvc/?username=shraddhagupta-tech&style=for-the-badge&color=69BCE5&label=PROFILE+VISITORS" /> -->
+<img src="https://komarev.com/ghpvc/?username=shraddhagupta-tech&style=for-the-badge&color=69BCE5&label=PROFILE+VISITORS" />
+<br/>
 
 <br/>
 
